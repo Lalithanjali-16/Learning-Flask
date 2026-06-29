@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<h2>Addition</h2>
+
+<form method="POST">
+
+Enter Number 1:
+<input type="number" name="num1" required>
+
+<br><br>
+
+Enter Number 2:
+<input type="number" name="num2" required>
+
+<br><br>
+
+<input type="submit" value="Add">
+
+</form>
+
+{% if result is not none %}
+<h3>Result = {{ result }}</h3>
+{% endif %}
+
+<br>
+
+<a href="/">Back</a>
+
+</body>
+</html>
